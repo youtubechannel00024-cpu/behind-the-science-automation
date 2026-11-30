@@ -342,31 +342,29 @@
             }
         },
         {
-            "id": "lEkMEM8qbY8",
-            "title": "Mini-CRISPR (Al3Cas12f): Kya DNA ko Body ke Andar Repair Karna Possible Hai?",
-            "url": "https://www.youtube.com/watch?v=lEkMEM8qbY8",
-            "topic": "Mini-CRISPR (Al3Cas12f / MG119-28) — Future of Targeted DNA Repair",
-            "style": "long-form-documentary",
-            "format": "16:9_1080p_24fps",
-            "duration": 598.54,
-            "local_video_path": "d:\\Youtube\\YouTube_Channels\\Behind_The_Science\\videos\\generated\\doc-001-mini-crispr-al3cas12f\\renders\\documentary_1080p.mp4",
-            "local_thumbnail_path": "d:\\Youtube\\YouTube_Channels\\Behind_The_Science\\videos\\generated\\doc-001-mini-crispr-al3cas12f\\renders\\thumbnail.jpg",
-            "staged_url": "https://n.uguu.se/uwblQsffbovT.mp4",
-            "published_at": "2026-11-27T18:12:38+05:30",
+            "id": "XYFsh3vK6L4",
+            "title": "Scientists Just Reversed Aging By 60+ Years! 🧬⏳ #Shorts",
+            "url": "https://www.youtube.com/watch?v=XYFsh3vK6L4",
+            "topic": "Cellular Aging Reversed 60+ Years (Epigenetic Reprogramming)",
+            "style": "inside-out",
+            "duration": 28.58,
+            "local_video_path": "d:\\Youtube\\YouTube_Channels\\Behind_The_Science\\videos\\generated\\sci-012-reversed-aging-60-years\\renders\\out.mp4",
+            "staged_url": "https://d.uguu.se/RZpVAVUElmKn.mp4",
+            "published_at": "2026-11-30T11:17:27.420186+05:30",
             "status": "published",
             "platforms": {
                 "youtube": {
-                    "id": "lEkMEM8qbY8",
-                    "url": "https://www.youtube.com/watch?v=lEkMEM8qbY8",
+                    "id": "XYFsh3vK6L4",
+                    "url": "https://www.youtube.com/watch?v=XYFsh3vK6L4",
                     "status": "published"
                 },
                 "facebook": {
-                    "id": "1130134916598230",
+                    "id": "1693174342147358",
                     "status": "published"
                 },
                 "instagram": {
-                    "id": null,
-                    "status": "manual_required_no_reels_api_deprecated"
+                    "id": "18094559231240503",
+                    "status": "published"
                 }
             },
             "stats": {
@@ -418,9 +416,9 @@
             "fb_id": "1181639274810931"
         },
         {
-            "title": "Mini-CRISPR (Al3Cas12f): Kya DNA ko Body ke Andar Repair Karna Possible Hai?",
-            "ig_id": null,
-            "fb_id": "1130134916598230"
+            "title": "Scientists Just Reversed Aging By 60+ Years!",
+            "ig_id": "18094559231240503",
+            "fb_id": "1693174342147358"
         }
     ]
 }
