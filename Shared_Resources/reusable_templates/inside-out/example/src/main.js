@@ -24,9 +24,7 @@ function draw(t) {
   ctx.restore();
   ctx.globalAlpha = 1; ctx.letterSpacing = '0px';
   if (i > 0 && lt < 0.12) { ctx.fillStyle = '#FFFFFF'; ctx.globalAlpha = 0.55 * (1 - lt / 0.12); ctx.fillRect(0, 0, W, H); ctx.globalAlpha = 1; }
-  // fade from / to black on the first and last 0.25 s
-  const fade = Math.min(clamp(t / 0.25), clamp((T.dur - t) / 0.35));
-  if (fade < 1) { ctx.fillStyle = '#000'; ctx.globalAlpha = 1 - fade; ctx.fillRect(0, 0, W, H); ctx.globalAlpha = 1; }
+  // Viral Shorts hook optimization: open at 100% brightness at t=0.00s (no black fade-in/out so feed thumbs & loops never blink black)
   drawCaption(t);
 }
 

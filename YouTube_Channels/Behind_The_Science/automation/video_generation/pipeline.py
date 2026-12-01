@@ -111,10 +111,10 @@ def create_project_for_topic(topic_info):
         script_data = {
             "title": topic_info.get("topic", "Science Explainer"),
             "voice": "en-US-ChristopherNeural",
-            "speed": 1.15,
-            "lead": 0.35,
-            "outro": 0.65,
-            "gap": 0.22,
+            "speed": 1.18,
+            "lead": 0.05,
+            "outro": 0.15,
+            "gap": 0.14,
             "music": "bed",
             "lines": lines
         }

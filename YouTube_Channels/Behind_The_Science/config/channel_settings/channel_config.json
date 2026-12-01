@@ -6,6 +6,8 @@
   "niche": "Science, Space, Technology, Scientific Facts, Discoveries and Experiments",
   "default_category_id": "28",
   "default_language": "en",
+  "default_audio_language": "en",
+  "country": "US",
   "privacy_status": "public",
   "made_for_kids": false,
   "playlists": {
