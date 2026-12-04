@@ -516,6 +516,45 @@
                 "likes": 0,
                 "comments": 0
             }
+        },
+        {
+            "id": "gNHUG1zeaYQ",
+            "title": "What ACTUALLY Happens If You Crack Your Neck? 🤯🦴 #Shorts",
+            "url": "https://www.youtube.com/watch?v=gNHUG1zeaYQ",
+            "topic": "What Happens If You Crack Your Neck (Synovial Fluid Cavitation, Cervical Vertebral Artery Tear, Clot & Stroke Risk)",
+            "style": "deep-dive",
+            "duration": 30.48,
+            "playlist_ids": [
+                "PLEZgc6prAhD0",
+                "PLLSGxsK9q3tY"
+            ],
+            "local_video_path": "d:\\Youtube\\YouTube_Channels\\Behind_The_Science\\videos\\generated\\sci-017-crack-your-neck\\renders\\sci-017-crack-your-neck.mp4",
+            "starter_comment_id": "UgyBoYKZdPQvo5bO3954AaABAg",
+            "published_at": "2026-12-04T13:25:12+05:30",
+            "status": "published",
+            "platforms": {
+                "youtube": {
+                    "id": "gNHUG1zeaYQ",
+                    "url": "https://www.youtube.com/watch?v=gNHUG1zeaYQ",
+                    "comment_id": "UgyBoYKZdPQvo5bO3954AaABAg",
+                    "status": "published"
+                },
+                "facebook": {
+                    "id": "2231525501080670",
+                    "status": "published"
+                },
+                "instagram": {
+                    "id": "18123407449960094",
+                    "url": "https://www.instagram.com/reel/DghOwNboORh/",
+                    "comment_id": "18060201731802824",
+                    "status": "published"
+                }
+            },
+            "stats": {
+                "views": 0,
+                "likes": 0,
+                "comments": 1
+            }
         }
     ],
     "cross_platform_published": [
@@ -583,6 +622,11 @@
             "title": "What ACTUALLY Happens If You Hold Your Poop For 3 Days?",
             "ig_id": "18430183900154861",
             "fb_id": "1080733138316002"
+        },
+        {
+            "title": "What ACTUALLY Happens If You Crack Your Neck?",
+            "ig_id": "18123407449960094",
+            "fb_id": "2231525501080670"
         }
     ]
 }
